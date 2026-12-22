@@ -260,25 +260,21 @@
     }
 
     .bs-trust-row {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
       padding-top: 16px;
       border-top: 1px solid var(--bs-border);
     }
 
     .bs-trust-value {
-      display: block;
+      display: inline-block;
       font-family: 'Poppins', sans-serif;
-      font-size: 17px;
+      font-size: 16px;
       font-weight: 700;
       color: var(--bs-brown);
       line-height: 1.2;
-    }
-
-    .bs-trust-label {
-      font-size: 12.5px;
-      color: var(--bs-muted);
     }
 
     .bs-hero-media {
@@ -417,6 +413,8 @@
     }
 
     .bs-video-frame {
+      width: 100%;
+      min-width: 0;
       background: var(--bs-white);
       padding: 10px;
       border-radius: var(--bs-radius-md);
@@ -426,18 +424,20 @@
 
     .bs-video-ratio {
       position: relative;
-      padding-bottom: 56.25%;
-      height: 0;
+      width: 100%;
+      aspect-ratio: 16 / 9;
       overflow: hidden;
       border-radius: var(--bs-radius-sm);
+      background: #000000;
     }
 
     .bs-video-ratio iframe {
       position: absolute;
       inset: 0;
-      width: 100%;
-      height: 100%;
+      width: 100% !important;
+      height: 100% !important;
       border: 0;
+      display: block;
     }
 
     .bs-story-content h2 {
@@ -461,7 +461,7 @@
       border-left: 4px solid var(--bs-red-deep);
       border-radius: 0 var(--bs-radius-sm) var(--bs-radius-sm) 0;
       padding: 14px 18px;
-      margin-bottom: 22px;
+      margin-bottom: 0;
     }
 
     .bs-role-box ul {
@@ -1039,8 +1039,7 @@
       }
 
       .bs-trust-row {
-        grid-template-columns: 1fr;
-        gap: 10px;
+        gap: 18px;
       }
 
       .bs-form-card {
@@ -1092,18 +1091,8 @@
             <a href="#skema-kemitraan" class="bs-btn bs-btn-secondary">Lihat Paket Mitra</a>
           </div>
           <div class="bs-trust-row">
-            <div>
-              <span class="bs-trust-value">Sejak 2003</span>
-              <span class="bs-trust-label">Pabrik Kota Batu</span>
-            </div>
-            <div>
-              <span class="bs-trust-value">1.000+ Kg/Bln</span>
-              <span class="bs-trust-label">Pasokan Stabil</span>
-            </div>
-            <div>
-              <span class="bs-trust-value">Halal BPJPH</span>
-              <span class="bs-trust-label">Tahan 12 Bulan</span>
-            </div>
+            <span class="bs-trust-value">Sejak 2003</span>
+            <span class="bs-trust-value">Halal BPJPH</span>
           </div>
         </div>
 
@@ -1190,7 +1179,6 @@
               <li>Kemasan ritel siap jual &amp; curah kiloan (repack/maklon)</li>
             </ul>
           </div>
-          <a href="#form-order" class="bs-btn bs-btn-primary">Hubungi Tim Grosir</a>
         </div>
       </div>
     </section>
