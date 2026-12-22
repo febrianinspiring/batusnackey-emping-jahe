@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>V2 (Ringkas &amp; Mobile-Friendly) - Produsen Emping Jahe Batu Snackey</title>
+  <title>V2 (Ringkas + Visual Lengkap) - Produsen Emping Jahe Batu Snackey</title>
   <meta name="description" content="Batu Snackey adalah produsen, supplier, grosir, distributor, dan agen snack serta camilan tradisional Kota Batu sejak 2003, termasuk Emping Jahe Premium Halal BPJPH.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,6 +19,7 @@
       --bs-brown: #634E42;
       --bs-green: #559E46;
       --bs-green-hover: #47873A;
+      --bs-wa: #25D366;
       --bs-ink: #1E2022;
       --bs-muted: #555E68;
       --bs-border: rgba(99, 78, 66, 0.14);
@@ -96,11 +97,6 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-    }
-
-    .bs-logo img {
-      height: 40px;
-      width: auto;
     }
 
     .bs-nav {
@@ -196,7 +192,7 @@
 
     .bs-hero-grid {
       display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
+      grid-template-columns: 1.05fr 0.95fr;
       gap: 44px;
       align-items: center;
     }
@@ -227,14 +223,14 @@
       font-size: 16.5px;
       line-height: 1.55;
       color: var(--bs-ink);
-      margin: 0 0 16px;
+      margin: 0 0 14px;
       max-width: 50ch;
     }
 
     .bs-check-list {
       list-style: none;
       padding: 0;
-      margin: 0 0 24px;
+      margin: 0 0 22px;
       display: grid;
       gap: 8px;
     }
@@ -260,14 +256,14 @@
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
 
     .bs-trust-row {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 14px;
-      padding-top: 18px;
+      padding-top: 16px;
       border-top: 1px solid var(--bs-border);
     }
 
@@ -285,17 +281,27 @@
       color: var(--bs-muted);
     }
 
-    .bs-hero-card {
+    .bs-hero-media {
+      position: relative;
       background: var(--bs-white);
       border-radius: var(--bs-radius-lg);
-      padding: 16px;
+      padding: 18px 18px 14px;
       border: 1px solid var(--bs-border);
       box-shadow: var(--bs-shadow-md);
     }
 
-    .bs-hero-card img {
-      width: 100%;
-      border-radius: var(--bs-radius-md);
+    .bs-hero-product-wrap {
+      position: relative;
+    }
+
+    .bs-hero-logo-overlay {
+      position: absolute;
+      left: 50%;
+      bottom: 6px;
+      transform: translateX(-50%);
+      width: 34%;
+      max-width: 140px;
+      filter: drop-shadow(0 2px 8px rgba(255, 255, 255, 0.9));
     }
 
     .bs-hero-caption {
@@ -309,7 +315,7 @@
 
     /* Section Defaults */
     .bs-section {
-      padding: 72px 0;
+      padding: 68px 0;
     }
 
     .bs-section-cream {
@@ -319,7 +325,7 @@
     .bs-section-header {
       text-align: center;
       max-width: 620px;
-      margin: 0 auto 38px;
+      margin: 0 auto 36px;
     }
 
     .bs-section-header h2 {
@@ -337,6 +343,32 @@
       margin: 0;
       font-size: 15.5px;
       color: var(--bs-muted);
+    }
+
+    /* Icon helper */
+    .bs-icon-circle {
+      flex-shrink: 0;
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background-color: var(--bs-cream);
+      border: 1px solid var(--bs-border-red);
+      color: var(--bs-red-deep);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .bs-icon-circle svg {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+    }
+
+    .bs-icon-circle.bs-icon-wa {
+      background-color: rgba(37, 211, 102, 0.12);
+      border-color: rgba(37, 211, 102, 0.35);
+      color: #25D366;
     }
 
     /* Keunggulan (2x2) */
@@ -362,22 +394,6 @@
       transform: translateY(-2px);
       border-color: var(--bs-border-red);
       box-shadow: var(--bs-shadow-md);
-    }
-
-    .bs-feature-num {
-      flex-shrink: 0;
-      width: 40px;
-      height: 40px;
-      border-radius: 10px;
-      background-color: var(--bs-cream);
-      border: 1px solid var(--bs-border-red);
-      color: var(--bs-red-deep);
-      font-family: 'Poppins', sans-serif;
-      font-size: 15px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
     }
 
     .bs-feature-card h3 {
@@ -510,6 +526,37 @@
       color: var(--bs-red-deep);
     }
 
+    /* Galeri Bukti Produksi & Pengiriman */
+    .bs-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .bs-gallery-card {
+      background: var(--bs-white);
+      border: 1px solid var(--bs-border);
+      border-radius: var(--bs-radius-md);
+      overflow: hidden;
+      box-shadow: var(--bs-shadow-sm);
+    }
+
+    .bs-gallery-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .bs-gallery-card p {
+      margin: 0;
+      padding: 10px 12px;
+      font-family: 'Poppins', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--bs-brown);
+      text-align: center;
+    }
+
     /* Produk */
     .bs-products-grid {
       display: grid;
@@ -564,23 +611,16 @@
       background: var(--bs-white);
       border: 1px solid var(--bs-border-red);
       border-radius: var(--bs-radius-sm);
-      padding: 20px 18px;
+      padding: 22px 18px;
+      text-align: center;
       box-shadow: 0 4px 14px rgba(226, 8, 20, 0.06);
     }
 
-    .bs-step-badge {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
+    .bs-step-card .bs-icon-circle {
+      margin: 0 auto 12px;
       background-color: var(--bs-red-deep);
+      border-color: var(--bs-red-deep);
       color: var(--bs-white);
-      font-family: 'Poppins', sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      margin-bottom: 10px;
     }
 
     .bs-step-card h3 {
@@ -595,7 +635,7 @@
       font-size: 14px;
     }
 
-    /* Skema Kemitraan — 2 Tier Comparison Cards (Crystal clear on Mobile & Desktop!) */
+    /* Skema Kemitraan — 2 Tier Comparison Cards */
     .bs-tier-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -756,6 +796,9 @@
     }
 
     .bs-info-block {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
       background: var(--bs-white);
       border: 1px solid var(--bs-border);
       border-radius: var(--bs-radius-sm);
@@ -946,6 +989,7 @@
         gap: 28px;
       }
 
+      .bs-gallery-grid,
       .bs-steps-grid {
         grid-template-columns: repeat(2, 1fr);
       }
@@ -972,17 +1016,22 @@
       }
 
       .bs-section {
-        padding: 48px 0;
+        padding: 46px 0;
       }
 
       .bs-section-header {
-        margin-bottom: 28px;
+        margin-bottom: 26px;
       }
 
       .bs-features-grid,
       .bs-products-grid,
       .bs-steps-grid {
         grid-template-columns: 1fr;
+      }
+
+      .bs-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
       }
 
       .bs-hero-actions .bs-btn {
@@ -1016,7 +1065,7 @@
       </a>
       <nav class="bs-nav" aria-label="Navigasi Halaman">
         <a href="#keunggulan">Keunggulan</a>
-        <a href="#tentang-kami">Tentang</a>
+        <a href="#galeri-produksi">Bukti Kirim</a>
         <a href="#koleksi-produk">Produk</a>
         <a href="#skema-kemitraan">Kemitraan</a>
         <a href="#faq">FAQ</a>
@@ -1058,14 +1107,17 @@
           </div>
         </div>
 
-        <div class="bs-hero-card">
-          <img src="https://batusnackey.com/wp-content/uploads/2026/11/banner-produk-emping-jahe.png" alt="Emping Jahe Premium Batu Snackey">
+        <div class="bs-hero-media">
+          <div class="bs-hero-product-wrap">
+            <img src="https://batusnackey.com/wp-content/uploads/2026/11/banner-produk-emping-jahe.png" alt="Emping Jahe Premium Batu Snackey">
+            <img src="https://batusnackey.com/wp-content/uploads/2025/08/logo-terbaru-transparan.png" alt="Logo Batu Snackey" class="bs-hero-logo-overlay">
+          </div>
           <div class="bs-hero-caption">Emping Jahe &amp; Camilan Tradisional · Harga Pabrik</div>
         </div>
       </div>
     </section>
 
-    <!-- 2. Keunggulan -->
+    <!-- 2. Keunggulan (with real icons) -->
     <section class="bs-section" id="keunggulan">
       <div class="bs-container">
         <div class="bs-section-header">
@@ -1075,7 +1127,9 @@
 
         <div class="bs-features-grid">
           <article class="bs-feature-card">
-            <span class="bs-feature-num">01</span>
+            <span class="bs-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 576 512"><path d="M546.2 9.7c-5.6-12.5-21.6-13-28.3-1.2C486.9 62.4 431.4 96 368 96h-80C182 96 96 182 96 288c0 7 .8 13.7 1.5 20.5C161.3 262.8 253.4 224 384 224c8.8 0 16 7.2 16 16s-7.2 16-16 16C132.6 256 26 410.1 2.4 468c-6.6 16.3 1.2 34.9 17.5 41.6 16.4 6.8 35-1.1 41.8-17.3 1.5-3.6 20.9-47.9 71.9-90.6 32.4 43.9 94 85.8 174.9 77.2C465.5 467.5 576 326.7 576 154.3c0-50.2-10.8-102.2-29.8-144.6z"/></svg>
+            </span>
             <div>
               <h3>Jahe Emprit Alami</h3>
               <p>Tanpa pengawet &amp; tanpa pemanis buatan.</p>
@@ -1083,7 +1137,9 @@
           </article>
 
           <article class="bs-feature-card">
-            <span class="bs-feature-num">02</span>
+            <span class="bs-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 512 512"><path d="M496 384H64V80c0-8.84-7.16-16-16-16H16C7.16 64 0 71.16 0 80v336c0 17.67 14.33 32 32 32h464c8.84 0 16-7.16 16-16v-32c0-8.84-7.16-16-16-16zM464 96H345.94c-21.38 0-32.09 25.85-16.97 40.97l32.4 32.4L288 242.75l-73.37-73.37c-12.5-12.5-32.76-12.5-45.25 0l-68.69 68.69c-6.25 6.25-6.25 16.38 0 22.63l22.62 22.62c6.25 6.25 16.38 6.25 22.63 0L192 237.25l73.37 73.37c12.5 12.5 32.76 12.5 45.25 0l96-96 32.4 32.4c15.12 15.12 40.97 4.41 40.97-16.97V112c.01-8.84-7.15-16-15.99-16z"/></svg>
+            </span>
             <div>
               <h3>Harga Tangan Pertama</h3>
               <p>Langsung dari produsen. Margin reseller hingga 55%.</p>
@@ -1091,7 +1147,9 @@
           </article>
 
           <article class="bs-feature-card">
-            <span class="bs-feature-num">03</span>
+            <span class="bs-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 512 512"><path d="M466.5 83.7l-192-80a48.15 48.15 0 0 0-36.9 0l-192 80C27.7 91.1 16 108.6 16 128c0 198.5 114.5 335.7 221.5 380.3 11.8 4.9 25.1 4.9 36.9 0C360.1 472.6 496 349.3 496 128c0-19.4-11.7-36.9-29.5-44.3zM256.1 446.3l-.1-381 175.9 73.3c-3.3 151.4-82.1 261.1-175.8 307.7z"/></svg>
+            </span>
             <div>
               <h3>Tahan 12 Bulan</h3>
               <p>Kemasan foil &amp; toples kedap udara, tetap renyah.</p>
@@ -1099,7 +1157,9 @@
           </article>
 
           <article class="bs-feature-card">
-            <span class="bs-feature-num">04</span>
+            <span class="bs-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 640 512"><path d="M621.3 237.3l-58.5-58.5c-12-12-28.3-18.7-45.3-18.7H480V64c0-17.7-14.3-32-32-32H32C14.3 32 0 46.3 0 64v336c0 44.2 35.8 80 80 80 26.3 0 49.4-12.9 64-32.4 14.6 19.6 37.7 32.4 64 32.4 44.2 0 80-35.8 80-80 0-5.5-.6-10.8-1.6-16h163.2c-1.1 5.2-1.6 10.5-1.6 16 0 44.2 35.8 80 80 80s80-35.8 80-80c0-5.5-.6-10.8-1.6-16H624c8.8 0 16-7.2 16-16v-85.5c0-17-6.7-33.2-18.7-45.2zM80 432c-17.6 0-32-14.4-32-32s14.4-32 32-32 32 14.4 32 32-14.4 32-32 32zm128 0c-17.6 0-32-14.4-32-32s14.4-32 32-32 32 14.4 32 32-14.4 32-32 32zm272-224h37.5c4.3 0 8.3 1.7 11.3 4.7l43.3 43.3H480v-48zm48 224c-17.6 0-32-14.4-32-32s14.4-32 32-32 32 14.4 32 32-14.4 32-32 32z"/></svg>
+            </span>
             <div>
               <h3>Kirim Aman Nusantara</h3>
               <p>Bubble wrap + kardus double-wall anti remuk.</p>
@@ -1151,37 +1211,36 @@
       </div>
     </section>
 
-    <!-- 5. Produk -->
-    <section class="bs-section bs-section-cream" id="koleksi-produk">
+    <!-- 5. Galeri Bukti Produksi & Pengiriman (RESTORED FROM LIVE PAGE!) -->
+    <section class="bs-section bs-section-cream" id="galeri-produksi">
       <div class="bs-container">
         <div class="bs-section-header">
-          <h2>Pilihan Kemasan <span class="bs-brown">Emping Jahe</span></h2>
-          <p>Tersedia juga curah kiloan polos 1 kg &amp; bal 5 kg tanpa label.</p>
+          <h2>Rutin Produksi &amp; <span class="bs-brown">Kirim Ribuan Pack</span></h2>
+          <p>Bukti pengemasan rapi &amp; distribusi ke toko oleh-oleh, minimarket, dan reseller.</p>
         </div>
 
-        <div class="bs-products-grid">
-          <article class="bs-product-card">
-            <img src="https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Toples.png" alt="Emping Jahe Toples 200g" loading="lazy">
-            <h3>Toples 200g</h3>
-            <p>Cocok untuk toko oleh-oleh &amp; hampers.</p>
-          </article>
-
-          <article class="bs-product-card">
-            <img src="https://batusnackey.com/wp-content/uploads/2025/08/MockUP-Jahe2.png" alt="Emping Jahe Pouch 100g" loading="lazy">
-            <h3>Pouch 100g</h3>
-            <p>Paling laris untuk ritel &amp; minimarket.</p>
-          </article>
-
-          <article class="bs-product-card">
-            <img src="https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Aluminium-Foil.png" alt="Mini Pouch Foil 75g" loading="lazy">
-            <h3>Mini Pouch 75g</h3>
-            <p>Ekonomis untuk tes pasar &amp; bundling.</p>
-          </article>
+        <div class="bs-gallery-grid">
+          <figure class="bs-gallery-card" style="margin:0;">
+            <img src="https://batusnackey.com/wp-content/uploads/elementor/thumbs/Persiapan-Pengiriman-Batu-Snackey-rm76pti4mshtxz69kg5uf58z9i9v0tuasgwgxkkuy4.webp" alt="Persiapan Pengiriman Batu Snackey" loading="lazy">
+            <p>Siap Kirim Partai Besar</p>
+          </figure>
+          <figure class="bs-gallery-card" style="margin:0;">
+            <img src="https://batusnackey.com/wp-content/uploads/elementor/thumbs/Keripik-Jahe-Kemasan-Premium-rm76pskafygjmd7mpxr7unhio4eht4qkgc8zgam94c.webp" alt="Packing Emping Jahe Kemasan Premium" loading="lazy">
+            <p>Packing Pouch Rapi</p>
+          </figure>
+          <figure class="bs-gallery-card" style="margin:0;">
+            <img src="https://batusnackey.com/wp-content/uploads/elementor/thumbs/gambar5-ra6jx2z4q8eonynocffloi6exzemq3jid31txjaf1o.jpg" alt="Proses Produksi Emping Jahe Higienis" loading="lazy">
+            <p>Produksi Higienis</p>
+          </figure>
+          <figure class="bs-gallery-card" style="margin:0;">
+            <img src="https://batusnackey.com/wp-content/uploads/elementor/thumbs/Tumpukan-Dus-Batu-Snackey-rm76pvdt0gkel73j9gz3k4rwga0lg81rgq7fw4i2lo.webp" alt="Tumpukan Dus Batu Snackey" loading="lazy">
+            <p>Karton Double-Wall</p>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- 6. Langkah Kemitraan -->
+    <!-- 6. Langkah Kemitraan (with real icons) -->
     <section class="bs-section" id="gabung-kemitraan">
       <div class="bs-container">
         <div class="bs-section-header">
@@ -1191,23 +1250,31 @@
 
         <div class="bs-steps-grid">
           <article class="bs-step-card">
-            <span class="bs-step-badge">1</span>
-            <h3>Isi Form</h3>
+            <span class="bs-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 576 512"><path d="M402.6 83.2l90.2 90.2c3.8 3.8 3.8 10 0 13.8L274.4 405.6l-92.8 10.3c-12.4 1.4-22.9-9.1-21.5-21.5l10.3-92.8L388.8 83.2c3.8-3.8 10-3.8 13.8 0zm162-22.9l-48.8-48.8c-15.2-15.2-39.9-15.2-55.2 0l-35.4 35.4c-3.8 3.8-3.8 10 0 13.8l90.2 90.2c3.8 3.8 10 3.8 13.8 0l35.4-35.4c15.2-15.3 15.2-40 0-55.2zM384 346.2V448H64V128h229.8c3.2 0 6.2-1.3 8.5-3.5l40-40c7.6-7.6 2.2-20.5-8.5-20.5H48C21.5 64 0 85.5 0 112v352c0 26.5 21.5 48 48 48h352c26.5 0 48-21.5 48-48V306.2c0-10.7-12.9-16-20.5-8.5l-40 40c-2.2 2.3-3.5 5.3-3.5 8.5z"/></svg>
+            </span>
+            <h3>1. Isi Form</h3>
             <p>Kirim kota &amp; rencana jumlah order.</p>
           </article>
           <article class="bs-step-card">
-            <span class="bs-step-badge">2</span>
-            <h3>Pilih Kemasan</h3>
+            <span class="bs-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 576 512"><path d="M560 288h-80v96l-32-21.3-32 21.3v-96h-80c-8.8 0-16 7.2-16 16v192c0 8.8 7.2 16 16 16h224c8.8 0 16-7.2 16-16V304c0-8.8-7.2-16-16-16zm-384-64h224c8.8 0 16-7.2 16-16V16c0-8.8-7.2-16-16-16h-80v96l-32-21.3L256 96V0h-80c-8.8 0-16 7.2-16 16v192c0 8.8 7.2 16 16 16zm64 64h-80v96l-32-21.3L96 384v-96H16c-8.8 0-16 7.2-16 16v192c0 8.8 7.2 16 16 16h224c8.8 0 16-7.2 16-16V304c0-8.8-7.2-16-16-16z"/></svg>
+            </span>
+            <h3>2. Pilih Kemasan</h3>
             <p>75g, 100g, 200g, atau curah bal.</p>
           </article>
           <article class="bs-step-card">
-            <span class="bs-step-badge">3</span>
-            <h3>Bayar Invoice</h3>
+            <span class="bs-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 640 512"><path d="M608 32H32C14.33 32 0 46.33 0 64v384c0 17.67 14.33 32 32 32h576c17.67 0 32-14.33 32-32V64c0-17.67-14.33-32-32-32zM176 327.88V344c0 4.42-3.58 8-8 8h-16c-4.42 0-8-3.58-8-8v-16.29c-11.29-.58-22.27-4.52-31.37-11.35-3.9-2.93-4.1-8.77-.57-12.14l11.75-11.21c2.77-2.64 6.89-2.76 10.13-.73 3.87 2.42 8.26 3.72 12.82 3.72h28.11c6.5 0 11.8-5.92 11.8-13.19 0-5.95-3.61-11.19-8.77-12.73l-45-13.5c-18.59-5.58-31.58-23.42-31.58-43.39 0-24.52 19.05-44.44 42.67-45.07V152c0-4.42 3.58-8 8-8h16c4.42 0 8 3.58 8 8v16.29c11.29.58 22.27 4.51 31.37 11.35 3.9 2.93 4.1 8.77.57 12.14l-11.75 11.21c-2.77 2.64-6.89 2.76-10.13.73-3.87-2.43-8.26-3.72-12.82-3.72h-28.11c-6.5 0-11.8 5.92-11.8 13.19 0 5.95 3.61 11.19 8.77 12.73l45 13.5c18.59 5.58 31.58 23.42 31.58 43.39 0 24.53-19.05 44.44-42.67 45.07zM416 312c0 4.42-3.58 8-8 8H296c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h112c4.42 0 8 3.58 8 8v16zm160 0c0 4.42-3.58 8-8 8h-80c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h80c4.42 0 8 3.58 8 8v16zm0-96c0 4.42-3.58 8-8 8H296c-4.42 0-8-3.58-8-8v-16c0-4.42 3.58-8 8-8h272c4.42 0 8 3.58 8 8v16z"/></svg>
+            </span>
+            <h3>3. Bayar Invoice</h3>
             <p>Konfirmasi via admin resmi.</p>
           </article>
           <article class="bs-step-card">
-            <span class="bs-step-badge">4</span>
-            <h3>Kirim Aman</h3>
+            <span class="bs-icon-circle" aria-hidden="true">
+              <svg viewBox="0 0 640 512"><path d="M624 352h-16V243.9c0-12.7-5.1-24.9-14.1-33.9L494 110.1c-9-9-21.2-14.1-33.9-14.1H416V48c0-26.5-21.5-48-48-48H112C85.5 0 64 21.5 64 48v48H8c-4.4 0-8 3.6-8 8v16c0 4.4 3.6 8 8 8h272c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H40c-4.4 0-8 3.6-8 8v16c0 4.4 3.6 8 8 8h208c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H8c-4.4 0-8 3.6-8 8v16c0 4.4 3.6 8 8 8h208c4.4 0 8 3.6 8 8v16c0 4.4-3.6 8-8 8H64v128c0 53 43 96 96 96s96-43 96-96h128c0 53 43 96 96 96s96-43 96-96h48c8.8 0 16-7.2 16-16v-32c0-8.8-7.2-16-16-16zM160 464c-26.5 0-48-21.5-48-48s21.5-48 48-48 48 21.5 48 48-21.5 48-48 48zm320 0c-26.5 0-48-21.5-48-48s21.5-48 48-48 48 21.5 48 48-21.5 48-48 48zm80-208H416V144h44.1l99.9 99.9V256z"/></svg>
+            </span>
+            <h3>4. Kirim Aman</h3>
             <p>Packing double-wall ke alamat Anda.</p>
           </article>
         </div>
@@ -1223,7 +1290,6 @@
         </div>
 
         <div class="bs-tier-grid">
-          <!-- Card 1: Reseller / Agen -->
           <article class="bs-tier-card">
             <div class="bs-tier-head">
               <span class="bs-tier-tag">Pemula &amp; Tes Pasar</span>
@@ -1257,7 +1323,6 @@
             </div>
           </article>
 
-          <!-- Card 2: Distributor -->
           <article class="bs-tier-card bs-tier-featured">
             <div class="bs-tier-head">
               <span class="bs-tier-tag">Margin Maksimal</span>
@@ -1302,8 +1367,38 @@
       </div>
     </section>
 
-    <!-- 8. Kontak & Form -->
-    <section class="bs-section" id="kontak">
+    <!-- 8. Produk -->
+    <section class="bs-section" id="koleksi-produk">
+      <div class="bs-container">
+        <div class="bs-section-header">
+          <h2>Pilihan Kemasan <span class="bs-brown">Emping Jahe</span></h2>
+          <p>Tersedia juga curah kiloan polos 1 kg &amp; bal 5 kg tanpa label.</p>
+        </div>
+
+        <div class="bs-products-grid">
+          <article class="bs-product-card">
+            <img src="https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Toples.png" alt="Emping Jahe Toples 200g" loading="lazy">
+            <h3>Toples 200g</h3>
+            <p>Cocok untuk toko oleh-oleh &amp; hampers.</p>
+          </article>
+
+          <article class="bs-product-card">
+            <img src="https://batusnackey.com/wp-content/uploads/2025/08/MockUP-Jahe2.png" alt="Emping Jahe Pouch 100g" loading="lazy">
+            <h3>Pouch 100g</h3>
+            <p>Paling laris untuk ritel &amp; minimarket.</p>
+          </article>
+
+          <article class="bs-product-card">
+            <img src="https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Aluminium-Foil.png" alt="Mini Pouch Foil 75g" loading="lazy">
+            <h3>Mini Pouch 75g</h3>
+            <p>Ekonomis untuk tes pasar &amp; bundling.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Kontak & Form (with real Map Marker & WhatsApp icons) -->
+    <section class="bs-section bs-section-cream" id="kontak">
       <div class="bs-container">
         <div class="bs-section-header">
           <h2>Hubungi Tim Grosir</h2>
@@ -1314,12 +1409,22 @@
           <div class="bs-contact-info">
             <h3>Kontak Batu Snackey</h3>
             <div class="bs-info-block">
-              <div class="bs-info-label">Alamat Pabrik</div>
-              <p class="bs-info-value">Jl. Lestari Utara RT 4 RW 3 No. 226, Ngaglik, Kota Batu, Jawa Timur 65311</p>
+              <span class="bs-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 384 512"><path d="M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"/></svg>
+              </span>
+              <div>
+                <div class="bs-info-label">Alamat Pabrik</div>
+                <p class="bs-info-value">Jl. Lestari Utara RT 4 RW 3 No. 226, Ngaglik, Kota Batu, Jawa Timur 65311</p>
+              </div>
             </div>
             <div class="bs-info-block">
-              <div class="bs-info-label">WhatsApp Grosir</div>
-              <p class="bs-info-value"><a href="https://wa.me/62895375507070" target="_blank" rel="noopener noreferrer">+62 895-3755-07070</a></p>
+              <span class="bs-icon-circle bs-icon-wa" aria-hidden="true">
+                <svg viewBox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/></svg>
+              </span>
+              <div>
+                <div class="bs-info-label">WhatsApp Grosir</div>
+                <p class="bs-info-value"><a href="https://wa.me/62895375507070" target="_blank" rel="noopener noreferrer">+62 895-3755-07070</a></p>
+              </div>
             </div>
             <div class="bs-map-wrap">
               <iframe src="https://maps.google.com/maps?q=Batu%20Snackey%20Kota%20Batu&t=m&z=15&output=embed&iwloc=near" title="Lokasi Pabrik Batu Snackey Kota Batu" loading="lazy"></iframe>
@@ -1353,8 +1458,8 @@
       </div>
     </section>
 
-    <!-- 9. FAQ -->
-    <section class="bs-section bs-section-cream" id="faq">
+    <!-- 10. FAQ -->
+    <section class="bs-section" id="faq">
       <div class="bs-container">
         <div class="bs-section-header">
           <h2>FAQ Singkat</h2>
@@ -1389,7 +1494,7 @@
   <footer class="bs-footer">
     <div class="bs-container">
       <strong>Batu Snackey</strong> — Produsen, Supplier, Grosir, Distributor &amp; Agen Camilan Tradisional Kota Batu.
-      <br><span style="font-size:12.5px; opacity:0.85;">Preview Versi 2 (Ringkas + 100% Native Elementor Free) · <a href="../" style="color:#FFF8E7; text-decoration:underline;">Lihat Versi 1</a></span>
+      <br><span style="font-size:12.5px; opacity:0.85;">Preview Versi 2 (Ringkas + Visual Lengkap + 100% Native Elementor Free) · <a href="../" style="color:#FFF8E7; text-decoration:underline;">Lihat Versi 1</a></span>
     </div>
   </footer>
 
