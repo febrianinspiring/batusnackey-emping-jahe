@@ -2738,7 +2738,7 @@
       ]
     },
     {
-      "id": "d932135",
+      "id": "0f826fa",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -4111,168 +4111,11 @@
             "align": "center"
           },
           "elements": []
-        },
-        {
-          "id": "dd0a819",
-          "elType": "container",
-          "isInner": true,
-          "settings": {
-            "flex_direction": "column",
-            "flex_align_items": "center",
-            "flex_gap": {
-              "unit": "px",
-              "size": 12,
-              "column": "12",
-              "row": "12",
-              "isLinked": true
-            },
-            "background_background": "classic",
-            "background_color": "#D31D24",
-            "border_radius": {
-              "unit": "px",
-              "top": "24",
-              "right": "24",
-              "bottom": "24",
-              "left": "24",
-              "isLinked": true
-            },
-            "padding": {
-              "unit": "px",
-              "top": "36",
-              "right": "28",
-              "bottom": "36",
-              "left": "28",
-              "isLinked": false
-            },
-            "margin": {
-              "unit": "px",
-              "top": "24",
-              "right": "0",
-              "bottom": "0",
-              "left": "0",
-              "isLinked": false
-            },
-            "box_shadow_box_shadow_type": "yes",
-            "box_shadow_box_shadow": {
-              "horizontal": 0,
-              "vertical": 10,
-              "blur": 28,
-              "spread": 0,
-              "color": "rgba(211, 29, 36, 0.22)"
-            }
-          },
-          "elements": [
-            {
-              "id": "0f826fa",
-              "elType": "widget",
-              "widgetType": "heading",
-              "settings": {
-                "title": "Siap Ambil Harga Pabrik Hari Ini?",
-                "header_size": "h2",
-                "title_color": "#FFFFFF",
-                "typography_typography": "custom",
-                "typography_font_family": "Poppins",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 26
-                },
-                "typography_font_weight": "700",
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.22
-                },
-                "align": "center",
-                "typography_font_size_mobile": {
-                  "unit": "px",
-                  "size": 21
-                }
-              },
-              "elements": []
-            },
-            {
-              "id": "242895a",
-              "elType": "widget",
-              "widgetType": "text-editor",
-              "settings": {
-                "editor": "<p>Dapatkan katalog grosir lengkap emping jahe &amp; camilan tradisional lainnya.</p>",
-                "text_color": "#FFFFFF",
-                "typography_typography": "custom",
-                "typography_font_family": "Roboto",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 15
-                },
-                "typography_font_weight": "400",
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.55
-                },
-                "align": "center"
-              },
-              "elements": []
-            },
-            {
-              "id": "3dcb2c3",
-              "elType": "widget",
-              "widgetType": "button",
-              "settings": {
-                "text": "Daftar Sekarang",
-                "link": {
-                  "url": "#form-order",
-                  "is_external": "",
-                  "nofollow": ""
-                },
-                "align": "center",
-                "align_mobile": "justify",
-                "background_color": "#FFFFFF",
-                "button_text_color": "#D31D24",
-                "button_background_hover_color": "#FFF8E7",
-                "hover_color": "#B8151B",
-                "hover_animation": "float",
-                "typography_typography": "custom",
-                "typography_font_family": "Poppins",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 15
-                },
-                "typography_font_weight": "700",
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.1
-                },
-                "border_radius": {
-                  "unit": "px",
-                  "top": "50",
-                  "right": "50",
-                  "bottom": "50",
-                  "left": "50",
-                  "isLinked": true
-                },
-                "text_padding": {
-                  "unit": "px",
-                  "top": "15",
-                  "right": "26",
-                  "bottom": "15",
-                  "left": "26",
-                  "isLinked": false
-                },
-                "button_box_shadow_box_shadow_type": "yes",
-                "button_box_shadow_box_shadow": {
-                  "horizontal": 0,
-                  "vertical": 6,
-                  "blur": 20,
-                  "spread": 0,
-                  "color": "rgba(0, 0, 0, 0.14)"
-                }
-              },
-              "elements": []
-            }
-          ]
         }
       ]
     },
     {
-      "id": "205831d",
+      "id": "fc23b70",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -4311,7 +4154,7 @@
       },
       "elements": [
         {
-          "id": "ddedbe4",
+          "id": "242895a",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -4338,7 +4181,7 @@
           "elements": []
         },
         {
-          "id": "da622d9",
+          "id": "3dcb2c3",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -4360,7 +4203,7 @@
           "elements": []
         },
         {
-          "id": "fce8978",
+          "id": "0de5ac8",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -4384,6 +4227,156 @@
             }
           },
           "elements": [
+            {
+              "id": "da622d9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 31
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 8,
+                  "column": "8",
+                  "row": "8",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "20",
+                  "left": "16",
+                  "isLinked": false
+                },
+                "border_border": "solid",
+                "border_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_color": "rgba(99, 78, 66, 0.14)",
+                "border_hover_border": "solid",
+                "border_hover_width": {
+                  "unit": "px",
+                  "top": "1",
+                  "right": "1",
+                  "bottom": "1",
+                  "left": "1",
+                  "isLinked": true
+                },
+                "border_hover_color": "rgba(226, 8, 20, 0.24)",
+                "border_hover_transition": {
+                  "unit": "s",
+                  "size": 0.2
+                },
+                "box_shadow_box_shadow_type": "yes",
+                "box_shadow_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 2,
+                  "blur": 10,
+                  "spread": 0,
+                  "color": "rgba(99, 78, 66, 0.06)"
+                },
+                "box_shadow_hover_box_shadow_type": "yes",
+                "box_shadow_hover_box_shadow": {
+                  "horizontal": 0,
+                  "vertical": 12,
+                  "blur": 28,
+                  "spread": 0,
+                  "color": "rgba(99, 78, 66, 0.12)"
+                }
+              },
+              "elements": [
+                {
+                  "id": "dd0a819",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Toples.png",
+                      "id": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d932135",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Toples 200g",
+                    "header_size": "h3",
+                    "title_color": "#634E42",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 17.5
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.22
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ddedbe4",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Cocok untuk toko oleh-oleh &amp; hampers.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.55
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                }
+              ]
+            },
             {
               "id": "a655fdb",
               "elType": "container",
@@ -4471,7 +4464,7 @@
                   "widgetType": "image",
                   "settings": {
                     "image": {
-                      "url": "https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Toples.png",
+                      "url": "https://batusnackey.com/wp-content/uploads/2025/08/MockUP-Jahe2.png",
                       "id": ""
                     },
                     "image_size": "full",
@@ -4492,7 +4485,7 @@
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
-                    "title": "Toples 200g",
+                    "title": "Pouch 100g",
                     "header_size": "h3",
                     "title_color": "#634E42",
                     "typography_typography": "custom",
@@ -4515,7 +4508,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Cocok untuk toko oleh-oleh &amp; hampers.</p>",
+                    "editor": "<p>Paling laris untuk ritel &amp; minimarket.</p>",
                     "text_color": "#555E68",
                     "typography_typography": "custom",
                     "typography_font_family": "Roboto",
@@ -4621,156 +4614,6 @@
                   "widgetType": "image",
                   "settings": {
                     "image": {
-                      "url": "https://batusnackey.com/wp-content/uploads/2025/08/MockUP-Jahe2.png",
-                      "id": ""
-                    },
-                    "image_size": "full",
-                    "align": "center",
-                    "image_border_radius": {
-                      "unit": "px",
-                      "top": "12",
-                      "right": "12",
-                      "bottom": "12",
-                      "left": "12",
-                      "isLinked": true
-                    }
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "b5e0f30",
-                  "elType": "widget",
-                  "widgetType": "heading",
-                  "settings": {
-                    "title": "Pouch 100g",
-                    "header_size": "h3",
-                    "title_color": "#634E42",
-                    "typography_typography": "custom",
-                    "typography_font_family": "Poppins",
-                    "typography_font_size": {
-                      "unit": "px",
-                      "size": 17.5
-                    },
-                    "typography_font_weight": "600",
-                    "typography_line_height": {
-                      "unit": "em",
-                      "size": 1.22
-                    },
-                    "align": "center"
-                  },
-                  "elements": []
-                },
-                {
-                  "id": "79930cf",
-                  "elType": "widget",
-                  "widgetType": "text-editor",
-                  "settings": {
-                    "editor": "<p>Paling laris untuk ritel &amp; minimarket.</p>",
-                    "text_color": "#555E68",
-                    "typography_typography": "custom",
-                    "typography_font_family": "Roboto",
-                    "typography_font_size": {
-                      "unit": "px",
-                      "size": 14
-                    },
-                    "typography_font_weight": "400",
-                    "typography_line_height": {
-                      "unit": "em",
-                      "size": 1.55
-                    },
-                    "align": "center"
-                  },
-                  "elements": []
-                }
-              ]
-            },
-            {
-              "id": "b82d84a",
-              "elType": "container",
-              "isInner": true,
-              "settings": {
-                "width": {
-                  "unit": "%",
-                  "size": 31
-                },
-                "width_mobile": {
-                  "unit": "%",
-                  "size": 100
-                },
-                "flex_direction": "column",
-                "flex_gap": {
-                  "unit": "px",
-                  "size": 8,
-                  "column": "8",
-                  "row": "8",
-                  "isLinked": true
-                },
-                "background_background": "classic",
-                "background_color": "#FFFFFF",
-                "border_radius": {
-                  "unit": "px",
-                  "top": "16",
-                  "right": "16",
-                  "bottom": "16",
-                  "left": "16",
-                  "isLinked": true
-                },
-                "padding": {
-                  "unit": "px",
-                  "top": "16",
-                  "right": "16",
-                  "bottom": "20",
-                  "left": "16",
-                  "isLinked": false
-                },
-                "border_border": "solid",
-                "border_width": {
-                  "unit": "px",
-                  "top": "1",
-                  "right": "1",
-                  "bottom": "1",
-                  "left": "1",
-                  "isLinked": true
-                },
-                "border_color": "rgba(99, 78, 66, 0.14)",
-                "border_hover_border": "solid",
-                "border_hover_width": {
-                  "unit": "px",
-                  "top": "1",
-                  "right": "1",
-                  "bottom": "1",
-                  "left": "1",
-                  "isLinked": true
-                },
-                "border_hover_color": "rgba(226, 8, 20, 0.24)",
-                "border_hover_transition": {
-                  "unit": "s",
-                  "size": 0.2
-                },
-                "box_shadow_box_shadow_type": "yes",
-                "box_shadow_box_shadow": {
-                  "horizontal": 0,
-                  "vertical": 2,
-                  "blur": 10,
-                  "spread": 0,
-                  "color": "rgba(99, 78, 66, 0.06)"
-                },
-                "box_shadow_hover_box_shadow_type": "yes",
-                "box_shadow_hover_box_shadow": {
-                  "horizontal": 0,
-                  "vertical": 12,
-                  "blur": 28,
-                  "spread": 0,
-                  "color": "rgba(99, 78, 66, 0.12)"
-                }
-              },
-              "elements": [
-                {
-                  "id": "0de5ac8",
-                  "elType": "widget",
-                  "widgetType": "image",
-                  "settings": {
-                    "image": {
                       "url": "https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Aluminium-Foil.png",
                       "id": ""
                     },
@@ -4788,7 +4631,7 @@
                   "elements": []
                 },
                 {
-                  "id": "fc23b70",
+                  "id": "b5e0f30",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -4811,7 +4654,7 @@
                   "elements": []
                 },
                 {
-                  "id": "8e6dcdd",
+                  "id": "79930cf",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -4839,7 +4682,7 @@
       ]
     },
     {
-      "id": "ff75805",
+      "id": "5dbe18a",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -4878,7 +4721,7 @@
       },
       "elements": [
         {
-          "id": "4ba412f",
+          "id": "4063476",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -4905,7 +4748,7 @@
           "elements": []
         },
         {
-          "id": "9e92fe7",
+          "id": "e001ce8",
           "elType": "widget",
           "widgetType": "text-editor",
           "settings": {
@@ -4927,7 +4770,7 @@
           "elements": []
         },
         {
-          "id": "f146a23",
+          "id": "e41ab5b",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -4953,7 +4796,7 @@
           },
           "elements": [
             {
-              "id": "8428012",
+              "id": "7e76fac",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -4976,7 +4819,7 @@
               },
               "elements": [
                 {
-                  "id": "c0ebbda",
+                  "id": "8e6dcdd",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -4998,7 +4841,7 @@
                   "elements": []
                 },
                 {
-                  "id": "7e76fac",
+                  "id": "fce8978",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -5033,7 +4876,7 @@
                   },
                   "elements": [
                     {
-                      "id": "69769f6",
+                      "id": "b82d84a",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "settings": {
@@ -5082,7 +4925,7 @@
                   ]
                 },
                 {
-                  "id": "45ef82b",
+                  "id": "c0ebbda",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -5117,7 +4960,7 @@
                   },
                   "elements": [
                     {
-                      "id": "b0146b5",
+                      "id": "205831d",
                       "elType": "widget",
                       "widgetType": "icon-box",
                       "settings": {
@@ -5166,7 +5009,7 @@
                   ]
                 },
                 {
-                  "id": "44d7b47",
+                  "id": "69769f6",
                   "elType": "widget",
                   "widgetType": "google_maps",
                   "settings": {
@@ -5185,7 +5028,7 @@
               ]
             },
             {
-              "id": "5dbe18a",
+              "id": "8428012",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -5253,7 +5096,7 @@
               },
               "elements": [
                 {
-                  "id": "4063476",
+                  "id": "b0146b5",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -5275,7 +5118,7 @@
                   "elements": []
                 },
                 {
-                  "id": "e001ce8",
+                  "id": "45ef82b",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -5296,7 +5139,7 @@
                   "elements": []
                 },
                 {
-                  "id": "e41ab5b",
+                  "id": "44d7b47",
                   "elType": "widget",
                   "widgetType": "shortcode",
                   "settings": {
@@ -5311,7 +5154,7 @@
       ]
     },
     {
-      "id": "075f2e4",
+      "id": "bc66181",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -5351,7 +5194,7 @@
       },
       "elements": [
         {
-          "id": "76ff82d",
+          "id": "389bc2f",
           "elType": "widget",
           "widgetType": "heading",
           "settings": {
@@ -5378,7 +5221,7 @@
           "elements": []
         },
         {
-          "id": "f945610",
+          "id": "e838a76",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -5402,33 +5245,33 @@
           },
           "elements": [
             {
-              "id": "55e3e5f",
+              "id": "b38e4fd",
               "elType": "widget",
               "widgetType": "accordion",
               "settings": {
                 "tabs": [
                   {
-                    "_id": "4e455cf",
+                    "_id": "4ba412f",
                     "tab_title": "Tahan berapa lama?",
                     "tab_content": "<p>Hingga 12 bulan di suhu ruang dalam kemasan tertutup rapat, tanpa pengawet.</p>"
                   },
                   {
-                    "_id": "389bc2f",
+                    "_id": "9e92fe7",
                     "tab_title": "Aman dikirim ke luar kota?",
                     "tab_content": "<p>Ya. Gulungan padat, dilapisi bubble wrap dan kardus tebal double-wall.</p>"
                   },
                   {
-                    "_id": "b38e4fd",
+                    "_id": "f146a23",
                     "tab_title": "Terlalu pedas untuk anak-anak?",
                     "tab_content": "<p>Tidak. Rasa hangat jahe seimbang dengan manis gurih wijen panggang.</p>"
                   },
                   {
-                    "_id": "e838a76",
+                    "_id": "ff75805",
                     "tab_title": "Bisa pesan curah tanpa label?",
                     "tab_content": "<p>Bisa. Tersedia curah 1 kg dan bal 5 kg untuk repackaging merk sendiri.</p>"
                   },
                   {
-                    "_id": "bc66181",
+                    "_id": "4e455cf",
                     "tab_title": "Bagaimana jika rusak saat dikirim?",
                     "tab_content": "<p>Garansi ganti baru dengan bukti video unboxing utuh.</p>"
                   }
