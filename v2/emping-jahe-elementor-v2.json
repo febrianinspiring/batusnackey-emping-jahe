@@ -199,9 +199,9 @@
                   "elType": "widget",
                   "widgetType": "button",
                   "settings": {
-                    "text": "Cek Harga Grosir",
+                    "text": "Lihat Info Kemitraan",
                     "link": {
-                      "url": "#form-order",
+                      "url": "#skema-kemitraan",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -255,9 +255,9 @@
                   "elType": "widget",
                   "widgetType": "button",
                   "settings": {
-                    "text": "Lihat Paket Mitra",
+                    "text": "Daftar Sekarang",
                     "link": {
-                      "url": "#skema-kemitraan",
+                      "url": "#form-order",
                       "is_external": "",
                       "nofollow": ""
                     },
