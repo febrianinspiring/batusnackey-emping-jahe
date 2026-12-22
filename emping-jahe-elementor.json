@@ -1,0 +1,4923 @@
+{
+  "content": [
+    {
+      "id": "6e3b5af",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "flex_direction": "row",
+        "flex_direction_tablet": "column",
+        "flex_align_items": "center",
+        "flex_gap": {
+          "unit": "px",
+          "size": 40,
+          "column": "40",
+          "row": "40",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFF8E7",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "40",
+          "right": "16",
+          "bottom": "48",
+          "left": "16",
+          "isLinked": false
+        },
+        "css_classes": "bs-hero-section"
+      },
+      "elements": [
+        {
+          "id": "8c85532",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 55
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 14,
+              "column": "14",
+              "row": "14",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "1d2124b",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p><strong>PRODUSEN, SUPPLIER, GROSIR, DISTRIBUTOR &amp; AGEN CAMILAN TRADISIONAL</strong></p>",
+                "text_color": "#D31D24",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 13
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "4f964db",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Produsen Emping Jahe &amp; Camilan Tradisional Kota Batu",
+                "header_size": "h1",
+                "title_color": "#634E42",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 44
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.16
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 30
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "a6dcb9c",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Batu Snackey adalah produsen tangan pertama, supplier grosir, distributor, dan agen untuk berbagai snack dan camilan tradisional khas Nusantara, salah satunya <strong>Emping Jahe Premium</strong> berpadu sari jahe asli, gula murni, dan taburan wijen panggang renyah.</p>",
+                "text_color": "#1E2022",
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16.5
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "6975f75",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Pasokan langsung dari pabrik Kota Batu sejak 2003 dengan margin keuntungan tinggi untuk toko oleh-oleh, minimarket, agen, reseller, dan distributor di seluruh Indonesia.</p>",
+                "text_color": "#555E68",
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "9d43aaa",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "column": "14",
+                  "row": "14",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "0",
+                  "bottom": "8",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "7b43aa2",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Konsultasi & Cek Harga Grosir",
+                    "link": {
+                      "url": "#form-order",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "align_mobile": "justify",
+                    "background_color": "#D31D24",
+                    "button_text_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "700",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "28",
+                      "bottom": "14",
+                      "left": "28",
+                      "isLinked": false
+                    },
+                    "_css_classes": "bs-btn-primary"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "352207d",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Lihat Skema Kemitraan",
+                    "link": {
+                      "url": "#skema-kemitraan",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "align_mobile": "justify",
+                    "background_color": "#FFFFFF",
+                    "button_text_color": "#634E42",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "700",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "28",
+                      "bottom": "14",
+                      "left": "28",
+                      "isLinked": false
+                    },
+                    "_css_classes": "bs-btn-secondary"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "4c27cfd",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "5aa16b3",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 2,
+                      "column": "2",
+                      "row": "2",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "8528c18",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Sejak 2003",
+                        "header_size": "h4",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "935bb88",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Produsen Asli Kota Batu</p>",
+                        "text_color": "#555E68",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d0fdfe6",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 2,
+                      "column": "2",
+                      "row": "2",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "0dabc69",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "1.000+ Kg/Bln",
+                        "header_size": "h4",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "a67c426",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Kapasitas Pasokan Stabil</p>",
+                        "text_color": "#555E68",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "6bf08a9",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 2,
+                      "column": "2",
+                      "row": "2",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "841d7e3",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Halal BPJPH",
+                        "header_size": "h4",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "58070dc",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Resmi &amp; Tahan 12 Bulan</p>",
+                        "text_color": "#555E68",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 13
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b7c063a",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 45
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_justify_content": "center"
+          },
+          "elements": [
+            {
+              "id": "3ba319e",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "14",
+                  "left": "18",
+                  "isLinked": false
+                },
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "css_classes": "bs-hero-card"
+              },
+              "elements": [
+                {
+                  "id": "c6edc55",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://batusnackey.com/wp-content/uploads/2026/11/banner-produk-emping-jahe.png",
+                      "id": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "75ac17d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p><strong>Emping Jahe &amp; Camilan Tradisional</strong> — Harga Grosir Tangan Pertama</p>",
+                    "text_color": "#634E42",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13.5
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "607ac73",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "16",
+          "bottom": "52",
+          "left": "16",
+          "isLinked": false
+        },
+        "_element_id": "keunggulan"
+      },
+      "elements": [
+        {
+          "id": "96517c1",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Mulai Kembangkan Bisnis Anda Bersama Batu Snackey",
+            "header_size": "h2",
+            "title_color": "#E20814",
+            "typography_typography": "custom",
+            "typography_font_family": "Poppins",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 34
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.25
+            },
+            "align": "center",
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "99193bf",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Kombinasi kualitas rasa camilan tradisional otentik dengan sistem pasokan produsen, supplier, dan grosir tangan pertama untuk pertumbuhan toko Anda.</p>",
+            "text_color": "#555E68",
+            "typography_typography": "custom",
+            "typography_font_family": "Roboto",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65
+            },
+            "align": "center"
+          },
+          "elements": []
+        },
+        {
+          "id": "d748f94",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_justify_content": "space-between",
+            "flex_gap": {
+              "unit": "px",
+              "size": 24,
+              "column": "24",
+              "row": "24",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "f36d20a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "row",
+                "flex_align_items": "flex-start",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 18,
+                  "column": "18",
+                  "row": "18",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "css_classes": "bs-feature-card"
+              },
+              "elements": [
+                {
+                  "id": "7907180",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 46
+                    },
+                    "min_height": {
+                      "unit": "px",
+                      "size": 46
+                    },
+                    "flex_justify_content": "center",
+                    "flex_align_items": "center",
+                    "background_background": "classic",
+                    "background_color": "#FFF8E7",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "css_classes": "bs-feature-num-box"
+                  },
+                  "elements": [
+                    {
+                      "id": "e91076c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "01",
+                        "header_size": "h4",
+                        "title_color": "#D31D24",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        },
+                        "align": "center"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "f6420af",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 6,
+                      "column": "6",
+                      "row": "6",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "5575551",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Bahan Jahe Emprit Alami",
+                        "header_size": "h3",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "600",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "73395e5",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Dibuat dari sari jahe segar, gula murni, dan wijen panggang pilihan. Tanpa bahan pengawet sintetis dan tanpa pemanis buatan.</p>",
+                        "text_color": "#555E68",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "5b8ed6b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "row",
+                "flex_align_items": "flex-start",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 18,
+                  "column": "18",
+                  "row": "18",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "css_classes": "bs-feature-card"
+              },
+              "elements": [
+                {
+                  "id": "6ed6363",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 46
+                    },
+                    "min_height": {
+                      "unit": "px",
+                      "size": 46
+                    },
+                    "flex_justify_content": "center",
+                    "flex_align_items": "center",
+                    "background_background": "classic",
+                    "background_color": "#FFF8E7",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "css_classes": "bs-feature-num-box"
+                  },
+                  "elements": [
+                    {
+                      "id": "fd92321",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "02",
+                        "header_size": "h4",
+                        "title_color": "#D31D24",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        },
+                        "align": "center"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "73151bf",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 6,
+                      "column": "6",
+                      "row": "6",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "205766f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Harga Produsen & Grosir Tangan Pertama",
+                        "header_size": "h3",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "600",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "63f6e27",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Permintaan snack tradisional penghangat tubuh terus meningkat. Dapatkan harga langsung dari produsen untuk margin reseller, agen, dan distributor yang lebih tinggi.</p>",
+                        "text_color": "#555E68",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "63e159f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "row",
+                "flex_align_items": "flex-start",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 18,
+                  "column": "18",
+                  "row": "18",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "css_classes": "bs-feature-card"
+              },
+              "elements": [
+                {
+                  "id": "257d10d",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 46
+                    },
+                    "min_height": {
+                      "unit": "px",
+                      "size": 46
+                    },
+                    "flex_justify_content": "center",
+                    "flex_align_items": "center",
+                    "background_background": "classic",
+                    "background_color": "#FFF8E7",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "css_classes": "bs-feature-num-box"
+                  },
+                  "elements": [
+                    {
+                      "id": "4a68b20",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "03",
+                        "header_size": "h4",
+                        "title_color": "#D31D24",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        },
+                        "align": "center"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "1d4b521",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 6,
+                      "column": "6",
+                      "row": "6",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "3aed061",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Renyah Tahan Lama Hingga 12 Bulan",
+                        "header_size": "h3",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "600",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "8fd74d2",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Dikemas dalam aluminium foil dan toples kedap udara agar tetap renyah, harum, dan tidak mudah tengik meski disimpan lama di rak toko.</p>",
+                        "text_color": "#555E68",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "8a3b133",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "row",
+                "flex_align_items": "flex-start",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 18,
+                  "column": "18",
+                  "row": "18",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "24",
+                  "bottom": "24",
+                  "left": "24",
+                  "isLinked": false
+                },
+                "css_classes": "bs-feature-card"
+              },
+              "elements": [
+                {
+                  "id": "dc26087",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 46
+                    },
+                    "min_height": {
+                      "unit": "px",
+                      "size": 46
+                    },
+                    "flex_justify_content": "center",
+                    "flex_align_items": "center",
+                    "background_background": "classic",
+                    "background_color": "#FFF8E7",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "css_classes": "bs-feature-num-box"
+                  },
+                  "elements": [
+                    {
+                      "id": "131e9ee",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "04",
+                        "header_size": "h4",
+                        "title_color": "#D31D24",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        },
+                        "align": "center"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "53706bf",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 6,
+                      "column": "6",
+                      "row": "6",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "e26f88a",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Pengiriman Grosir Aman ke Seluruh Indonesia",
+                        "header_size": "h3",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "600",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d8eae1c",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Pengemasan safety bubble wrap dan karton double-wall tebal khusus pengiriman partai besar ke toko oleh-oleh, minimarket, dan agen berbagai kota.</p>",
+                        "text_color": "#555E68",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bf0504f",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "flex_direction": "row",
+        "flex_direction_tablet": "column",
+        "flex_align_items": "center",
+        "flex_justify_content": "space-between",
+        "flex_gap": {
+          "unit": "px",
+          "size": 40,
+          "column": "40",
+          "row": "40",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFF8E7",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "16",
+          "bottom": "52",
+          "left": "16",
+          "isLinked": false
+        },
+        "_element_id": "tentang-kami"
+      },
+      "elements": [
+        {
+          "id": "486e728",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 48
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            }
+          },
+          "elements": [
+            {
+              "id": "2bd4e09",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "12",
+                  "bottom": "12",
+                  "left": "12",
+                  "isLinked": false
+                },
+                "css_classes": "bs-video-frame"
+              },
+              "elements": [
+                {
+                  "id": "93a6f76",
+                  "elType": "widget",
+                  "widgetType": "video",
+                  "settings": {
+                    "youtube_url": "https://youtu.be/_BI4tdFMybw",
+                    "video_type": "youtube",
+                    "controls": "yes"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f03aa3c",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "width": {
+              "unit": "%",
+              "size": 48
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 14,
+              "column": "14",
+              "row": "14",
+              "isLinked": true
+            }
+          },
+          "elements": [
+            {
+              "id": "e10baf5",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Mengenal Produsen Camilan Tradisional Batu Snackey",
+                "header_size": "h2",
+                "title_color": "#E20814",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 25
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "958e355",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Berdiri sejak tahun 2003 di Kota Batu, Jawa Timur, Batu Snackey adalah produsen sekaligus supplier grosir yang berfokus pada snack dan camilan tradisional berkualitas, meliputi <strong>emping jahe, keripik buah, dan kerupuk buah</strong>.</p>",
+                "text_color": "#555E68",
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "92199c8",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Emping jahe kami diolah dari perpaduan aroma jahe emprit pilihan, karamelisasi manis yang pas di lidah, serta baluran wijen panggang renyah yang disukai berbagai kalangan.</p>",
+                "text_color": "#555E68",
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "9504307",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "20",
+                  "bottom": "16",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-role-callout"
+              },
+              "elements": [
+                {
+                  "id": "fac58e2",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p><strong>Melayani Kebutuhan B2B &amp; Kemitraan:</strong> Pabrik produsen, supplier grosir, distributor wilayah, agen resmi, hingga kemasan curah kiloan polos (repackaging/maklon) dengan kapasitas produksi 1.000+ kg per bulan.</p>",
+                    "text_color": "#1E2022",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14.5
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "643c15a",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Hubungi Tim Grosir Kami",
+                "link": {
+                  "url": "#form-order",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "left",
+                "align_mobile": "justify",
+                "background_color": "#D31D24",
+                "button_text_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "typography_font_weight": "700",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "14",
+                  "right": "28",
+                  "bottom": "14",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "_css_classes": "bs-btn-primary"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf63224",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "64",
+          "right": "24",
+          "bottom": "64",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "44",
+          "right": "16",
+          "bottom": "44",
+          "left": "16",
+          "isLinked": false
+        }
+      },
+      "elements": [
+        {
+          "id": "c9d7125",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_direction_tablet": "column",
+            "flex_align_items": "center",
+            "flex_justify_content": "space-between",
+            "flex_gap": {
+              "unit": "px",
+              "size": 28,
+              "column": "28",
+              "row": "28",
+              "isLinked": true
+            },
+            "background_background": "classic",
+            "background_color": "#FFFFFF",
+            "border_radius": {
+              "unit": "px",
+              "top": "24",
+              "right": "24",
+              "bottom": "24",
+              "left": "24",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "32",
+              "right": "36",
+              "bottom": "32",
+              "left": "36",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "24",
+              "right": "20",
+              "bottom": "24",
+              "left": "20",
+              "isLinked": false
+            },
+            "css_classes": "bs-halal-card"
+          },
+          "elements": [
+            {
+              "id": "0927488",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 28
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "background_background": "classic",
+                "background_color": "#FFFBF0",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "flex_justify_content": "center"
+              },
+              "elements": [
+                {
+                  "id": "8d7dd34",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://batusnackey.com/wp-content/uploads/2026/09/logo_bpjph_halal-1024x576.png",
+                      "id": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    },
+                    "width": {
+                      "unit": "%",
+                      "size": 85
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "37f6732",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 68
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "703ef5f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Tersertifikasi Halal Resmi BPJPH",
+                    "header_size": "h2",
+                    "title_color": "#E20814",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 26
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 22
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "229b4f7",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Seluruh produk camilan tradisional dan emping jahe Batu Snackey diproduksi dengan standar higienis dan telah mengantongi sertifikat Halal resmi dari Badan Penyelenggara Jaminan Produk Halal (BPJPH), Republik Indonesia. Aman dipasarkan di toko oleh-oleh, minimarket, maupun pasar modern.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15.5
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "833ce98",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 310
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFF8E7",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "50",
+                      "right": "50",
+                      "bottom": "50",
+                      "left": "50",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "18",
+                      "bottom": "8",
+                      "left": "18",
+                      "isLinked": false
+                    },
+                    "css_classes": "bs-halal-badge"
+                  },
+                  "elements": [
+                    {
+                      "id": "d435314",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>ID Sertifikat: ID35110013377231023</strong></p>",
+                        "text_color": "#D31D24",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfeafe0",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFF8E7",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "16",
+          "bottom": "52",
+          "left": "16",
+          "isLinked": false
+        },
+        "_element_id": "koleksi-produk"
+      },
+      "elements": [
+        {
+          "id": "be28eec",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Pilihan Kemasan Emping Jahe",
+            "header_size": "h2",
+            "title_color": "#E20814",
+            "typography_typography": "custom",
+            "typography_font_family": "Poppins",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 34
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.25
+            },
+            "align": "center",
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "c2d7490",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Tersedia berbagai ukuran kemasan siap jual hingga curah kiloan polos tanpa label untuk kebutuhan reseller, agen, distributor, dan repackaging merk sendiri.</p>",
+            "text_color": "#555E68",
+            "typography_typography": "custom",
+            "typography_font_family": "Roboto",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65
+            },
+            "align": "center"
+          },
+          "elements": []
+        },
+        {
+          "id": "c18b01b",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_justify_content": "space-between",
+            "flex_gap": {
+              "unit": "px",
+              "size": 20,
+              "column": "20",
+              "row": "20",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "4801c3b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 31
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "22",
+                  "left": "18",
+                  "isLinked": false
+                },
+                "css_classes": "bs-product-card"
+              },
+              "elements": [
+                {
+                  "id": "9b12d23",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Toples.png",
+                      "id": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "467f901",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Emping Jahe Toples 200g",
+                    "header_size": "h3",
+                    "title_color": "#634E42",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "22ac1e9",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Kemasan toples kokoh dan rapi, cocok untuk display toko oleh-oleh, hampers, dan suguhan keluarga.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "8827e19",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 31
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "22",
+                  "left": "18",
+                  "isLinked": false
+                },
+                "css_classes": "bs-product-card"
+              },
+              "elements": [
+                {
+                  "id": "fcdb4aa",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://batusnackey.com/wp-content/uploads/2025/08/MockUP-Jahe2.png",
+                      "id": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "554fab2",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Emping Jahe Pouch 100g",
+                    "header_size": "h3",
+                    "title_color": "#634E42",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "822e787",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Ukuran paling laris untuk penjualan ritel harian, minimarket, dan pesanan online reseller.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "c374a8d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 31
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "18",
+                  "right": "18",
+                  "bottom": "22",
+                  "left": "18",
+                  "isLinked": false
+                },
+                "css_classes": "bs-product-card"
+              },
+              "elements": [
+                {
+                  "id": "e845e0c",
+                  "elType": "widget",
+                  "widgetType": "image",
+                  "settings": {
+                    "image": {
+                      "url": "https://batusnackey.com/wp-content/uploads/2026/11/Emping-Jahe-Aluminium-Foil.png",
+                      "id": ""
+                    },
+                    "image_size": "full",
+                    "align": "center",
+                    "image_border_radius": {
+                      "unit": "px",
+                      "top": "12",
+                      "right": "12",
+                      "bottom": "12",
+                      "left": "12",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "858eec7",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Mini Pouch Foil 75g",
+                    "header_size": "h3",
+                    "title_color": "#634E42",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "38b0713",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Kemasan aluminium foil ekonomis dan praktis, ideal untuk tes pasar maupun paket bundling camilan tradisional.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b5e204f",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "16",
+          "bottom": "52",
+          "left": "16",
+          "isLinked": false
+        },
+        "_element_id": "gabung-kemitraan"
+      },
+      "elements": [
+        {
+          "id": "0bda89f",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Cara Mudah Jadi Agen, Reseller &amp; Distributor",
+            "header_size": "h2",
+            "title_color": "#E20814",
+            "typography_typography": "custom",
+            "typography_font_family": "Poppins",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 34
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.25
+            },
+            "align": "center",
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "10bdd9d",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Hanya 4 langkah praktis untuk mulai memasarkan emping jahe dan camilan tradisional Batu Snackey di kota Anda.</p>",
+            "text_color": "#555E68",
+            "typography_typography": "custom",
+            "typography_font_family": "Roboto",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65
+            },
+            "align": "center"
+          },
+          "elements": []
+        },
+        {
+          "id": "8ec4a3a",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_justify_content": "space-between",
+            "flex_gap": {
+              "unit": "px",
+              "size": 18,
+              "column": "18",
+              "row": "18",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "87b083a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 23
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "20",
+                  "bottom": "22",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-step-card"
+              },
+              "elements": [
+                {
+                  "id": "153bd16",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "min_height": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "flex_justify_content": "center",
+                    "flex_align_items": "center",
+                    "background_background": "classic",
+                    "background_color": "#D31D24",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "a9ceace",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "1",
+                        "header_size": "h4",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        },
+                        "align": "center"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "25322f1",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Isi Formulir",
+                    "header_size": "h3",
+                    "title_color": "#E20814",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "8609860",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Isi form singkat untuk menyampaikan estimasi kuota order dan kota penjualan Anda.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14.5
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "658c4ea",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 23
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "20",
+                  "bottom": "22",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-step-card"
+              },
+              "elements": [
+                {
+                  "id": "a485412",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "min_height": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "flex_justify_content": "center",
+                    "flex_align_items": "center",
+                    "background_background": "classic",
+                    "background_color": "#D31D24",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "9eb91a7",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "2",
+                        "header_size": "h4",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        },
+                        "align": "center"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "ffbae68",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Pilih Produk",
+                    "header_size": "h3",
+                    "title_color": "#E20814",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "8a662dc",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Tentukan varian mini pouch 75g, pouch 100g, toples 200g, atau kemasan bal curah kiloan.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14.5
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "50ef924",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 23
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "20",
+                  "bottom": "22",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-step-card"
+              },
+              "elements": [
+                {
+                  "id": "24751fe",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "min_height": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "flex_justify_content": "center",
+                    "flex_align_items": "center",
+                    "background_background": "classic",
+                    "background_color": "#D31D24",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "cf933b6",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "3",
+                        "header_size": "h4",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        },
+                        "align": "center"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d0e917c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Pembayaran",
+                    "header_size": "h3",
+                    "title_color": "#E20814",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c590806",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Selesaikan invoice pembayaran resmi dari admin grosir untuk konfirmasi pesanan Anda.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14.5
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "2e463d2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 23
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "22",
+                  "right": "20",
+                  "bottom": "22",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-step-card"
+              },
+              "elements": [
+                {
+                  "id": "ee778b0",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "min_height": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "flex_justify_content": "center",
+                    "flex_align_items": "center",
+                    "background_background": "classic",
+                    "background_color": "#D31D24",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "8",
+                      "right": "8",
+                      "bottom": "8",
+                      "left": "8",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "ab9dcb5",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "4",
+                        "header_size": "h4",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        },
+                        "align": "center"
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "7472180",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Pengiriman",
+                    "header_size": "h3",
+                    "title_color": "#E20814",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 18
+                    },
+                    "typography_font_weight": "600",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "df9c414",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Pesanan langsung dikemas rapi dengan karton double-wall dan dikirim aman ke alamat Anda.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14.5
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5a9a5af",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFF8E7",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "16",
+          "bottom": "52",
+          "left": "16",
+          "isLinked": false
+        },
+        "_element_id": "skema-kemitraan"
+      },
+      "elements": [
+        {
+          "id": "69265a7",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Perbandingan Skema Reseller / Agen vs Distributor",
+            "header_size": "h2",
+            "title_color": "#E20814",
+            "typography_typography": "custom",
+            "typography_font_family": "Poppins",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 34
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.25
+            },
+            "align": "center",
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "6f9d052",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Pilih skema pasokan grosir yang paling sesuai dengan skala toko dan target pasar Anda.</p>",
+            "text_color": "#555E68",
+            "typography_typography": "custom",
+            "typography_font_family": "Roboto",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65
+            },
+            "align": "center"
+          },
+          "elements": []
+        },
+        {
+          "id": "710c5bf",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 0,
+              "column": "0",
+              "row": "0",
+              "isLinked": true
+            },
+            "border_radius": {
+              "unit": "px",
+              "top": "16",
+              "right": "16",
+              "bottom": "16",
+              "left": "16",
+              "isLinked": true
+            },
+            "margin": {
+              "unit": "px",
+              "top": "20",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "bs-table-container"
+          },
+          "elements": [
+            {
+              "id": "092e460",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#E20814",
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "20",
+                  "bottom": "16",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-table-header"
+              },
+              "elements": [
+                {
+                  "id": "948d2dd",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 30
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "f637f6d",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Skema Kemitraan</strong></p>",
+                        "text_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "cea708b",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "68f5a94",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>RESELLER / AGEN</p>",
+                        "text_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "682d30c",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "9d4857a",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>DISTRIBUTOR</p>",
+                        "text_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "c649b6b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "20",
+                  "bottom": "16",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-table-row"
+              },
+              "elements": [
+                {
+                  "id": "7328fd0",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 30
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "22326d9",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Minimal Pembelian (MOQ)</strong></p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "bccbb61",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "e9ceeff",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>84 Pcs</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "023fb8b",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "c3af237",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>1.000 Pcs</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "df26208",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFBF0",
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "20",
+                  "bottom": "16",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-table-row"
+              },
+              "elements": [
+                {
+                  "id": "c191521",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 30
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "6defbe3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Estimasi Modal Awal</strong></p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "2bfdb98",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "a9d42a4",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>± Rp 1,1 Juta – Rp 1,6 Juta</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a6518f3",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "aabfede",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>± Rp 13,5 Juta – Rp 17,5 Juta</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "742c86f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "20",
+                  "bottom": "16",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-table-row"
+              },
+              "elements": [
+                {
+                  "id": "13a5cae",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 30
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "42704af",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Harga Per Produk</strong></p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "7f99604",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "af92ac3",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Standar Grosir (lebih murah dari harga retail)</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "9d4a9d9",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "c6bb266",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Lebih murah Rp1.000 – Rp2.600/pcs dibanding harga reseller</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b6bbdba",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFBF0",
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "20",
+                  "bottom": "16",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-table-row"
+              },
+              "elements": [
+                {
+                  "id": "d180d46",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 30
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "7ed209f",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Rata-rata Margin Profit</strong></p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "fd8a772",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "d229c12",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>35% – 45%</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "aa9336d",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "bef0f44",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>40% – 55%</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "b746da2",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "20",
+                  "bottom": "16",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-table-row"
+              },
+              "elements": [
+                {
+                  "id": "d7adebf",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 30
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "338cdf1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Fasilitas Stok</strong></p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "6236f2d",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "ef4a019",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Bebas persaingan lokal</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "eb0bb01",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "b0946f1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Prioritas Pasokan & Kuasai Wilayah 1 Kota</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "e290e7f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFBF0",
+                "padding": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "20",
+                  "bottom": "16",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "css_classes": "bs-table-row"
+              },
+              "elements": [
+                {
+                  "id": "b502390",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 30
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "64b9b03",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Rekomendasi</strong></p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "d94e2d0",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "3f2d702",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Cocok untuk pemula, toko kecil & tes pasar</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "80b2616",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "width": {
+                      "unit": "%",
+                      "size": 35
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "aba7d09",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Cocok untuk pemain grosir, supplier & pemilik toko besar</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14.5
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "48aaa56",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p><em>*Disclaimer: Hasil dan keuntungan tiap mitra dapat bervariasi bergantung pada kondisi pasar wilayah.</em></p>",
+            "text_color": "#555E68",
+            "typography_typography": "custom",
+            "typography_font_family": "Roboto",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 13.5
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65
+            },
+            "align": "center"
+          },
+          "elements": []
+        },
+        {
+          "id": "719da41",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": {
+              "unit": "px",
+              "size": 14,
+              "column": "14",
+              "row": "14",
+              "isLinked": true
+            },
+            "background_background": "classic",
+            "background_color": "#D31D24",
+            "border_radius": {
+              "unit": "px",
+              "top": "24",
+              "right": "24",
+              "bottom": "24",
+              "left": "24",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "44",
+              "right": "32",
+              "bottom": "44",
+              "left": "32",
+              "isLinked": false
+            },
+            "margin": {
+              "unit": "px",
+              "top": "28",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            },
+            "css_classes": "bs-cta-banner"
+          },
+          "elements": [
+            {
+              "id": "8eee98a",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Siap Memasarkan Camilan Tradisional Unggulan di Kota Anda?",
+                "header_size": "h2",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.25
+                },
+                "align": "center",
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 22
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "65a88cf",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Daftar sekarang sebagai mitra reseller, agen, atau distributor resmi Batu Snackey dan dapatkan katalog harga grosir tangan pertama.</p>",
+                "text_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Roboto",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15.5
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.65
+                },
+                "align": "center"
+              },
+              "elements": []
+            },
+            {
+              "id": "67af826",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Daftar Kemitraan Sekarang",
+                "link": {
+                  "url": "#form-order",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "center",
+                "align_mobile": "justify",
+                "background_color": "#FFFFFF",
+                "button_text_color": "#D31D24",
+                "typography_typography": "custom",
+                "typography_font_family": "Poppins",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "typography_font_weight": "700",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "50",
+                  "right": "50",
+                  "bottom": "50",
+                  "left": "50",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "14",
+                  "right": "28",
+                  "bottom": "14",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "_css_classes": "bs-btn-white"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "288d326",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "flex_direction": "column",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "16",
+          "bottom": "52",
+          "left": "16",
+          "isLinked": false
+        },
+        "_element_id": "kontak"
+      },
+      "elements": [
+        {
+          "id": "1a495ae",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Langkah Besar Dimulai Dari Sini",
+            "header_size": "h2",
+            "title_color": "#E20814",
+            "typography_typography": "custom",
+            "typography_font_family": "Poppins",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 34
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.25
+            },
+            "align": "center",
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "54ae903",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Hubungi langsung pabrik dan kantor pemasaran Batu Snackey untuk konsultasi katalog grosir emping jahe dan camilan tradisional lainnya.</p>",
+            "text_color": "#555E68",
+            "typography_typography": "custom",
+            "typography_font_family": "Roboto",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65
+            },
+            "align": "center"
+          },
+          "elements": []
+        },
+        {
+          "id": "0e677e7",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "flex_direction": "row",
+            "flex_direction_tablet": "column",
+            "flex_justify_content": "space-between",
+            "flex_align_items": "flex-start",
+            "flex_gap": {
+              "unit": "px",
+              "size": 32,
+              "column": "32",
+              "row": "32",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "24",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "bd2351c",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 18,
+                  "column": "18",
+                  "row": "18",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "f03c4a6",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Kontak Batu Snackey",
+                    "header_size": "h3",
+                    "title_color": "#E20814",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 24
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b8a350f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "20",
+                      "bottom": "18",
+                      "left": "20",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 4,
+                      "column": "4",
+                      "row": "4",
+                      "isLinked": true
+                    },
+                    "css_classes": "bs-info-block"
+                  },
+                  "elements": [
+                    {
+                      "id": "ef3c394",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Alamat Produksi &amp; Kantor",
+                        "header_size": "h4",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "1285db8",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Jl. Lestari Utara RT 4 RW 3 No. 226, Ngaglik, Kec. Batu, Kota Batu, Jawa Timur 65311</p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "51327d3",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "18",
+                      "right": "20",
+                      "bottom": "18",
+                      "left": "20",
+                      "isLinked": false
+                    },
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 4,
+                      "column": "4",
+                      "row": "4",
+                      "isLinked": true
+                    },
+                    "css_classes": "bs-info-block"
+                  },
+                  "elements": [
+                    {
+                      "id": "5b09b3c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "WhatsApp Official Grosir",
+                        "header_size": "h4",
+                        "title_color": "#634E42",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Poppins",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.25
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "5fc428e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><a href=\"https://wa.me/62895375507070\" target=\"_blank\" rel=\"noopener noreferrer\">+62 895-3755-07070</a></p>",
+                        "text_color": "#1E2022",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Roboto",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "0c73509",
+                  "elType": "widget",
+                  "widgetType": "google_maps",
+                  "settings": {
+                    "address": "Batu Snackey Kota Batu",
+                    "zoom": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "height": {
+                      "unit": "px",
+                      "size": 280
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "cd575c3",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "width": {
+                  "unit": "%",
+                  "size": 48
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "16",
+                  "right": "16",
+                  "bottom": "16",
+                  "left": "16",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "34",
+                  "right": "30",
+                  "bottom": "34",
+                  "left": "30",
+                  "isLinked": false
+                },
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "26",
+                  "right": "20",
+                  "bottom": "26",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "_element_id": "form-order",
+                "css_classes": "bs-form-card"
+              },
+              "elements": [
+                {
+                  "id": "b99fdf9",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Konsultasi Peluang Kemitraan",
+                    "header_size": "h3",
+                    "title_color": "#E20814",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Poppins",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 24
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.25
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "64fbf95",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Isi data singkat di bawah ini untuk terhubung langsung dengan admin grosir Batu Snackey via WhatsApp.</p>",
+                    "text_color": "#555E68",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Roboto",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14.5
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "d030a00",
+                  "elType": "widget",
+                  "widgetType": "shortcode",
+                  "settings": {
+                    "shortcode": "[contact-form-7 id=\"5742\"]"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6735fec",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1140
+        },
+        "flex_direction": "column",
+        "flex_align_items": "center",
+        "flex_gap": {
+          "unit": "px",
+          "size": 12,
+          "column": "12",
+          "row": "12",
+          "isLinked": true
+        },
+        "background_background": "classic",
+        "background_color": "#FFF8E7",
+        "padding": {
+          "unit": "px",
+          "top": "72",
+          "right": "24",
+          "bottom": "72",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "52",
+          "right": "16",
+          "bottom": "52",
+          "left": "16",
+          "isLinked": false
+        },
+        "_element_id": "faq"
+      },
+      "elements": [
+        {
+          "id": "5055f49",
+          "elType": "widget",
+          "widgetType": "heading",
+          "settings": {
+            "title": "Pertanyaan Umum (FAQ)",
+            "header_size": "h2",
+            "title_color": "#E20814",
+            "typography_typography": "custom",
+            "typography_font_family": "Poppins",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 34
+            },
+            "typography_font_weight": "700",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.25
+            },
+            "align": "center",
+            "typography_font_size_mobile": {
+              "unit": "px",
+              "size": 26
+            }
+          },
+          "elements": []
+        },
+        {
+          "id": "48ffaef",
+          "elType": "widget",
+          "widgetType": "text-editor",
+          "settings": {
+            "editor": "<p>Jawaban singkat seputar daya simpan, keamanan pengiriman, dan pemesanan curah/maklon emping jahe.</p>",
+            "text_color": "#555E68",
+            "typography_typography": "custom",
+            "typography_font_family": "Roboto",
+            "typography_font_size": {
+              "unit": "px",
+              "size": 16
+            },
+            "typography_font_weight": "400",
+            "typography_line_height": {
+              "unit": "em",
+              "size": 1.65
+            },
+            "align": "center"
+          },
+          "elements": []
+        },
+        {
+          "id": "cb02c91",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "width": {
+              "unit": "px",
+              "size": 820
+            },
+            "max_width": {
+              "unit": "%",
+              "size": 100
+            },
+            "align_self": "center",
+            "padding": {
+              "unit": "px",
+              "top": "20",
+              "right": "0",
+              "bottom": "0",
+              "left": "0",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "b43e2c2",
+              "elType": "widget",
+              "widgetType": "accordion",
+              "settings": {
+                "tabs": [
+                  {
+                    "_id": "b2f020c",
+                    "tab_title": "Berapa lama masa kadaluarsa Emping Jahe?",
+                    "tab_content": "<p>Emping jahe kami memiliki daya simpan hingga 12 bulan dalam kondisi kemasan tertutup rapat pada suhu ruang normal tanpa bahan pengawet kimia.</p>"
+                  },
+                  {
+                    "_id": "49c401b",
+                    "tab_title": "Apakah produk aman dan tidak mudah remuk saat dikirim?",
+                    "tab_content": "<p>Sangat aman. Struktur gulungan emping jahe dibuat padat dan kokoh. Seluruh pengiriman jarak jauh dilapisi bubble wrap per karton dan menggunakan kardus tebal tipe double-wall.</p>"
+                  },
+                  {
+                    "_id": "242ed41",
+                    "tab_title": "Apakah rasa jahenya terlalu pedas untuk anak-anak?",
+                    "tab_content": "<p>Komposisi resep kami seimbang. Jahe memberikan sensasi hangat melegakan tanpa rasa pahit menyengat, dipadu manis gurih wijen panggang alami.</p>"
+                  },
+                  {
+                    "_id": "f1a305c",
+                    "tab_title": "Apakah melayani pemesanan curah kiloan polos tanpa label?",
+                    "tab_content": "<p>Ya, kami melayani kemasan curah 1 Kg dan bal 5 Kg tanpa label untuk mitra yang ingin melakukan repackaging atau maklon menggunakan merk sendiri.</p>"
+                  },
+                  {
+                    "_id": "b8df93a",
+                    "tab_title": "Bagaimana jika ada produk yang rusak selama pengiriman?",
+                    "tab_content": "<p>Kami memberikan garansi retur atau penggantian bila terjadi kerusakan parah selama ekspedisi, dengan menyertakan bukti rekaman video unboxing utuh.</p>"
+                  }
+                ],
+                "title_color": "#1E2022",
+                "tab_active_color": "#D31D24",
+                "title_typography_typography": "custom",
+                "title_typography_font_family": "Poppins",
+                "title_typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "title_typography_font_weight": "600",
+                "content_color": "#555E68",
+                "content_typography_typography": "custom",
+                "content_typography_font_family": "Roboto",
+                "content_typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Produsen Emping Jahe - Batu Snackey (Redesign)",
+  "type": "page"
+}

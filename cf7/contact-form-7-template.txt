@@ -1,0 +1,21 @@
+[hidden email default:get]
+
+<label> Nama Lengkap
+[text* nama placeholder "Nama Anda"] </label>
+
+<label> Nomor WhatsApp
+[tel* nomorwa placeholder "Misal: 085100987456"] </label>
+
+<label> Kota / Lokasi Penjualan
+[text* lokasi placeholder "Misal: Jakarta, Surabaya, Bandung"] </label>
+
+<label> Jenis Kemitraan
+[select jenis-kemitraan include_blank "Reseller / Agen (MOQ 84 pcs)" "Distributor (MOQ 1.000 pcs)" "Curah Kiloan / Maklon" "Mau Tanya Dulu"] </label>
+
+<label> Pesan / Kebutuhan Order
+[textarea* pesan placeholder "Tulis pertanyaan atau rencana order Anda di sini"] </label>
+
+[submit "Chat WhatsApp Admin Grosir"]
+
+[hidden gclid id:gclid default:get]
+[hidden fbclid id:fbclid default:get]
