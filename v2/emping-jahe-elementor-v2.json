@@ -40,19 +40,31 @@
           "isLinked": false
         },
         "overflow": "hidden",
+        "min_height": {
+          "unit": "vh",
+          "size": 100
+        },
+        "min_height_tablet": {
+          "unit": "px",
+          "size": 0
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 0
+        },
         "padding": {
           "unit": "px",
-          "top": "56",
+          "top": "64",
           "right": "24",
-          "bottom": "64",
+          "bottom": "72",
           "left": "24",
           "isLinked": false
         },
         "padding_mobile": {
           "unit": "px",
-          "top": "34",
+          "top": "56",
           "right": "16",
-          "bottom": "44",
+          "bottom": "52",
           "left": "16",
           "isLinked": false
         }

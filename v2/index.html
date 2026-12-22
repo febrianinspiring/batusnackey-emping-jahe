@@ -186,7 +186,10 @@
     .bs-hero {
       background-color: var(--bs-cream);
       border-radius: 0 0 36px 36px;
-      padding: 52px 0 64px;
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      padding: 64px 0 72px;
       overflow: hidden;
     }
 
@@ -1011,7 +1014,8 @@
       }
 
       .bs-hero {
-        padding: 32px 0 44px;
+        min-height: auto;
+        padding: 56px 0 56px;
         border-radius: 0 0 24px 24px;
       }
 
@@ -1056,22 +1060,6 @@
   </style>
 </head>
 <body>
-
-  <header class="bs-topbar">
-    <div class="bs-container bs-topbar-inner">
-      <a href="https://batusnackey.com/" aria-label="Batu Snackey Beranda">
-        <img src="https://batusnackey.com/wp-content/uploads/2025/08/logo-terbaru-transparan.png" alt="Logo Batu Snackey" style="height:40px;width:auto;">
-      </a>
-      <nav class="bs-nav" aria-label="Navigasi Halaman">
-        <a href="#keunggulan">Keunggulan</a>
-        <a href="#galeri-produksi">Bukti Kirim</a>
-        <a href="#koleksi-produk">Produk</a>
-        <a href="#skema-kemitraan">Kemitraan</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <a href="#form-order" class="bs-btn bs-btn-primary bs-btn-sm">Daftar Mitra</a>
-    </div>
-  </header>
 
   <main>
     <!-- 1. Hero -->
